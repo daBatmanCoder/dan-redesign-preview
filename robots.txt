@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /admin
+Disallow: /community/
+Disallow: /api/
+Sitemap: https://www.dan-ashkenazi.com/sitemap.xml
